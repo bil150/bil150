@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Bilal 👋
 
-<!--
-**bil150/bil150** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack analyst-developer in Brussels. I design and build products end to end: architecture, databases, APIs, web apps and CI/CD.
 
-Here are some ideas to get you started:
+**Stack:** TypeScript · Node.js · Python · React · Docker · Jenkins · GitHub Actions · PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [opal-atelier](https://github.com/bil150/opal-atelier): studio tools for visual artists (React, Electron, offline PWA)
+- [open-fast-domotic](https://github.com/bil150/open-fast-domotic): local home automation hub (Python API, React, Docker)
+- [simpletimetracker](https://github.com/bil150/simpletimetracker): time tracker reachable on your home network (Electron, Express, SQLite)
+
+My professional work lives in private repositories. These are my personal projects.
+
+[LinkedIn](https://www.linkedin.com/in/bilal-chafaoui/) 
